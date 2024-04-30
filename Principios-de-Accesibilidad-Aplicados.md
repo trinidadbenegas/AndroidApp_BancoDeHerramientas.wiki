@@ -7,3 +7,4 @@ Web 2.0 para promover la accesibilidad de la información, facilitando especialm
 ## Contraste mínimo
 ![image](https://github.com/trinidadbenegas/AndroidApp_BancoDeHerramientas/assets/107001574/cd97c7e1-2b74-4911-9a24-4999f8da33ab)
 
+http://colorsafe.co/
